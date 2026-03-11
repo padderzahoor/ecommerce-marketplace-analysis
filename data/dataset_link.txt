@@ -1,0 +1,5 @@
+Here is the link of the orgianl Brazilian E-Commerce Public Dataset by Olist which I used in this project. 
+
+https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+
+Under License : CC BY-NC-SA 4.0  https://creativecommons.org/licenses/by-nc-sa/4.0/
